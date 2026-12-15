@@ -1,131 +1,67 @@
-<div align="center">
+<p align="center">
+  <a href="https://harshaldhote-11-66e7.vercel.app/">
+    <picture>
+      <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+      <img src="assets/hero.svg" width="840" alt="Hi, I'm Harshal. I build backend systems that hold up to an audit. A request climbs six checker levels to approval while every step is written to a hash-chained audit log.">
+    </picture>
+  </a>
+</p>
 
-<h1>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="32" />
-  Harshal Dhote
-  https://harshaldhote-11-66e7.vercel.app/
-</h1>
+<p align="center">
+  <a href="https://harshaldhote-11-66e7.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/harshal-dhote-6929b7211/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:dhoteharshal16@gmail.com"><b>Email</b></a>
+</p>
 
-<p><em>Software Engineer | System Architecture</em></p>
+I'm a software engineer at Ardur Technology in Pune. Most of my work is Java and Spring Boot for banks and other regulated businesses: approval chains, permissions, audit trails and the background jobs that keep documents moving. I like the parts of software people only notice when they break, and making sure they don't.
 
-<a href="mailto:dhoteharshal16@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-0078D4?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/14harshaldhote">
-  <img src="https://img.shields.io/badge/GitHub-Profile-24292e?style=for-the-badge&logo=github" />
-</a>
-<a href="tel:+919657889839">
-  <img src="https://img.shields.io/badge/Phone-Available-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-</a>
+**Follow the orange dot.** Up there it's a request waiting on six approvals. Further down it's a document, a tax lot, the sun, a heartbeat and someone walking home.
 
-</div>
+## Systems that have to be right
 
----
+<p align="center">
+  <img src="assets/document-review.svg" width="410" alt="Document review: 150+ rules read first, people correct the rules. Most documents pass; one goes to a person, and the correction grows a new rule.">
+  <img src="assets/garage-crm.svg" width="410" alt="Garage CRM: 50+ garages share it and nobody sees a neighbour's rows. A request tries the next garage's lane and gets turned back.">
+</p>
 
-## About Me
+- **Bank approvals.** The Spring Boot services behind customer onboarding, credit and transaction approvals. Up to six checker levels, each with its own permissions, and every change recorded so an auditor can replay any decision.
+- **Document review.** A Python engine with 150+ business rules does the first pass. A review that took one to two hours now takes 10 to 20 minutes.
+- **Garage CRM.** Job cards, inventory and billing. Tenants are kept apart at the query layer, and payments are retried and reconciled so nobody is charged twice.
 
-I am a backend and systems engineer with a strong focus on **secure application design**, **architecture development**, and **high-performance backend engineering**.  
-My work centers around building platforms that are:
+## Things I build because I'm curious
 
-- security-hardened  
-- scalable under real production workloads  
-- modular and maintainable  
-- automation-driven  
-- privacy-compliant  
+<p align="center">
+  <a href="https://github.com/14harshaldhote/Tax-Aware-Portfolio-Rebalancer"><img src="assets/tax-aware-rebalancer.svg" width="410" alt="Tax-Aware Rebalancer: track the index, keep the tax, lot by lot."></a>
+  <a href="https://github.com/14harshaldhote/ShopSpring-JWT-React-MySQL"><img src="assets/shopspring.svg" width="410" alt="ShopSpring: a shop where every security claim has an attack test."></a>
+  <a href="https://github.com/14harshaldhote/LotusLab"><img src="assets/lotuslab.svg" width="410" alt="LotusLab: a lotus pond that lives on real weather."></a>
+  <a href="https://github.com/14harshaldhote/CityLab"><img src="assets/citylab.svg" width="410" alt="CityLab: a toy Indian town that lives by itself. Follow anyone."></a>
+  <a href="https://github.com/14harshaldhote/doctorsWorld"><img src="assets/doctors-world.svg" width="410" alt="Doctors World: a 3D story game, from terrified intern to Chief of Medicine."></a>
+  <a href="https://github.com/14harshaldhote/lifewall-ios"><img src="assets/lifewall.svg" width="410" alt="LifeWall: an iPhone lock screen that knows what time of your day it is."></a>
+</p>
 
-I work across backend services, workflow engines, infrastructure components, and intelligent data pipelines to deliver systems that organizations rely on for daily operations.
+More to look at:
 
----
+- [**Crop disease detection**](https://github.com/14harshaldhote/Yolo-Pytorch-Crop-Disease-DETECTION_model-on-raspberryPi4): a YOLOv5 model on a Raspberry Pi 4, [published with IEEE](https://ieeexplore.ieee.org/document/10266199).
+- [**Chest CT classifier**](https://github.com/14harshaldhote/DeepLearning-Cancer-disease-classification-MLFlow-DVC): a model that shows where it looked and asks for an expert when it isn't sure.
+- [**Product Importer**](https://github.com/14harshaldhote/fulFil): half a million rows from a CSV, imported live while you watch.
 
-## What I Work On
+## Toolkit
 
-### Architecture & System Design
-- Design modular backend architectures for complex business workflows  
-- Break down monolithic systems into structured, scalable components  
-- Build permission-driven platforms supporting multi-role structures  
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/toolkit-mobile.svg">
+    <img src="assets/toolkit.svg" width="840" alt="One request, end to end: React, Spring Security with JWT, OAuth2 and RBAC, Java and Spring Boot, Redis and Celery, Python with FastAPI and Django, MySQL and PostgreSQL. Runs on Docker, Kubernetes and AWS.">
+  </picture>
+</p>
 
-### Secure Backend Development
-- Develop robust APIs using Spring Boot, Django, and Flask  
-- Implement JWT authentication, encrypted sessions, and RBAC  
-- Apply privacy-first design with CSRF protection, sanitization, and strict access layers  
+Also: SQL, Flask, OpenCV, Tesseract OCR, HTML, CSS and Git.
 
-### Data Automation & Intelligent Processing
-- Build OCR and computer vision pipelines using OpenCV and Tesseract  
-- Design high-throughput document processing systems  
-- Use Celery, Redis, and async workers to handle large operations with stability  
+## Writing
 
-### Interface & Frontend Logic
-- Develop fast, modular interfaces using React (Vite) and Redux  
-- Focus on performance optimization and clean state management  
+- [4.3% or 0.9%? Measuring tax savings honestly](https://harshaldhote-11-66e7.vercel.app/blog/tax-aware-rebalancer/)
+- [Building a pond that runs on real weather](https://harshaldhote-11-66e7.vercel.app/blog/lotuslab/)
+- [My cancer classifier said 100%. It was wrong.](https://harshaldhote-11-66e7.vercel.app/blog/chest-ct-classifier/)
 
-### Platform Engineering & DevOps
-- Containerize services using Docker for reproducible deployments  
-- Work with cloud-native tools such as Kubernetes and AWS  
-- Optimize SQL and caching layers for maximum system throughput  
-
----
-
-## Technical Skills
-
-### Languages
-
-<div style="display: flex; flex-wrap: wrap; gap: 6px;">
-
-<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML/CSS-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-
-</div>
-
-### Frameworks
-
-<div style="display: flex; flex-wrap: wrap; gap: 6px;">
-
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-
-</div>
-
-### Tools & Technologies
-
-<div style="display: flex; flex-wrap: wrap; gap: 6px;">
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-
-</div>
-
-### Libraries & APIs
-
-<div style="display: flex; flex-wrap: wrap; gap: 6px;">
-
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/Tesseract%20OCR-0A0A0A?style=for-the-badge&logo=tesseract&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" />
-<img src="https://img.shields.io/badge/React%20Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-
-</div>
----
-
-## Engineering Focus Areas
-
-- Backend engineering and secure API development  
-- Workflow-driven platform design  
-- High-volume data and document processing  
-- Containerized and cloud-native backend systems  
-- Role-based and compliance-driven application logic  
-- Performance optimization and scalable database design  
----
-
-<div align="center">
-  <strong>Engineering systems that are secure, scalable, and built on strong architectural principles.</strong>
-  <br /><br />
-  <img src="https://komarev.com/ghpvc/?username=14harshaldhote&color=blue&style=for-the-badge" />
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=14harshaldhote&label=profile+views&color=FF7043&style=flat" alt="Profile views">
+</p>
